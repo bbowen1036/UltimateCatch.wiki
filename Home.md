@@ -46,7 +46,7 @@
 * Create Posts, Likes, Follows, and Comments 
 
 ### 10/29
-* Styling
+* Add experience feature
 
 ### 10/30
 * Finish styling
