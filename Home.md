@@ -18,8 +18,10 @@
   
 
 ## Functionality and MVP
-- [ ] Google Maps API allowing users to pin location and update data to that location.
+- [ ] Interactive Google Maps API allowing users to pin location and update data to that location.
 - [ ] Integrated real-time Weather API
+- [ ] User authorization: sign up and log in
+- [ ] Display popup modal upon click of a mapped pin with site specific information
 
 ## Technologies
   + This project is built with the MERN stack: MongoDB, Express, React, and Node.
