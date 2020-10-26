@@ -11,3 +11,20 @@
     <br> 
   • <a href="#group-members-and-work-breakdown">Group Members and Work Breakdown</a> 
     <br> 
+
+
+## Background and Overview
+
+
+## Functionality and MVP
+
+## Technologies
+
+## Technical Challenges
+
+## Group Members and Work Breakdown 
+  + Brian Bowen
+  + Zach Vaillancourt
+  + Jonathan Jo
+
+
