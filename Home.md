@@ -34,4 +34,20 @@
   + Zach Vaillancourt
   + Jonathan Jo
 
+### 10/26
+* User Auth
+* Frontend Signup / Sign in 
+
+### 10/27
+* Map API integration 
+* Mouseover region feature
+
+### 10/28
+* Create Posts, Likes, Follows, and Comments 
+
+### 10/29
+* Styling
+
+### 10/30
+* Finish styling
 
