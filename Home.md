@@ -2,7 +2,7 @@
 
 <h4 align="center">Your personal Fishing Guide.</h4>
 
-<p align="center">
+<p align="left">
   • <a href="#background-and-overview">Background and Overview</a> 
   • <a href="#functionality-and-mvp">Functionality and MVP</a> 
   • <a href="#technologies">Technologies</a> 
