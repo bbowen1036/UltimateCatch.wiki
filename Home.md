@@ -22,6 +22,7 @@
 - [ ] Integrated real-time Weather API
 - [ ] User authorization: sign up and log in
 - [ ] Display popup modal upon click of a mapped pin with site specific information
+- [ ] Page allowing users to follow/ comment/ and like other users and their posts
 
 ## Technologies
   + This project is built with the MERN stack: MongoDB, Express, React, and Node.
