@@ -18,6 +18,8 @@
   
 
 ## Functionality and MVP
+- [ ] Google Maps API allowing users to pin location and update data to that location.
+- [ ] Integrated real-time Weather API
 
 ## Technologies
   + This project is built with the MERN stack: MongoDB, Express, React, and Node.
