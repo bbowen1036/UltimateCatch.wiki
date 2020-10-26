@@ -14,11 +14,13 @@
 
 
 ## Background and Overview
-
+  The Ultimate Catch is the serious angler's best kept secret. It is a web and mobile friendly app that anglers can use to track their best fishing spots and post their 'Ultimate Catch'. Through social connectivity it creates a community of experienced and novice a fisherman alike, and allows them to share their photos, comments, likes, and tips.
+  
 
 ## Functionality and MVP
 
 ## Technologies
+  + This project is built with the MERN stack: MongoDB, Express, React, and Node.
 
 ## Technical Challenges
 
